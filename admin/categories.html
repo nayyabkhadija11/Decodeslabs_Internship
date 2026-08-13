@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      TechWrite Admin — Categories
+    </title>
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-side">
+        <div class="admin-brand">
+          <i class="fa-solid fa-bolt">
+          </i>
+          Tech
+          <span>
+            Write
+          </span>
+        </div>
+        <nav class="admin-nav">
+          <a class="" href="dashboard.html">
+            <i class="fa-solid fa-gauge-high">
+            </i>
+            <span>
+              Dashboard
+            </span>
+          </a>
+          <a class="" href="articles.html">
+            <i class="fa-solid fa-file-lines">
+            </i>
+            <span>
+              Articles
+            </span>
+          </a>
+          <a class="active" href="categories.html">
+            <i class="fa-solid fa-folder-tree">
+            </i>
+            <span>
+              Categories
+            </span>
+          </a>
+          <a class="" href="media.html">
+            <i class="fa-solid fa-images">
+            </i>
+            <span>
+              Media
+            </span>
+          </a>
+          <a class="" href="comments.html">
+            <i class="fa-solid fa-comments">
+            </i>
+            <span>
+              Comments
+            </span>
+          </a>
+          <a class="" href="users.html">
+            <i class="fa-solid fa-users">
+            </i>
+            <span>
+              Users
+            </span>
+          </a>
+          <a class="" href="newsletter.html">
+            <i class="fa-solid fa-newspaper">
+            </i>
+            <span>
+              Newsletter
+            </span>
+          </a>
+          <a class="" href="settings.html">
+            <i class="fa-solid fa-gear">
+            </i>
+            <span>
+              Settings
+            </span>
+          </a>
+          <a href="../index.html">
+            <i class="fa-solid fa-right-from-bracket">
+            </i>
+            <span>
+              Logout
+            </span>
+          </a>
+        </nav>
+      </aside>
+      <main class="admin-main">
+        <header class="admin-top">
+          <div class="admin-user">
+            <i class="fa-regular fa-bell" style="margin-right:18px">
+            </i>
+            <i class="fa-solid fa-circle-user" style="margin-right:7px">
+            </i>
+            Admin
+          </div>
+        </header>
+        <section class="admin-content">
+          <div class="admin-head">
+            <h1>
+              Categories
+            </h1>
+            <button id="addCategory" class="btn">
+              + Add New Category
+            </button>
+          </div>
+          <div class="admin-card">
+            <div class="table-wrap">
+              <table id="categoryTable" class="admin-table">
+                <thead>
+                  <tr>
+                    <th>
+                      Title
+                    </th>
+                    <th>
+                      Article Count
+                    </th>
+                    <th>
+                      Date
+                    </th>
+                    <th>
+                      Action
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      AI Tools
+                    </td>
+                    <td>
+                      45
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      Guides
+                    </td>
+                    <td>
+                      32
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      Technology
+                    </td>
+                    <td>
+                      38
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      AI Image
+                    </td>
+                    <td>
+                      28
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      Tutorials
+                    </td>
+                    <td>
+                      41
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      Productivity
+                    </td>
+                    <td>
+                      26
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      News
+                    </td>
+                    <td>
+                      24
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      Reviews
+                    </td>
+                    <td>
+                      30
+                    </td>
+                    <td>
+                      May 1, 2026
+                    </td>
+                    <td>
+                      <span class="action" data-edit>
+                        Edit
+                      </span>
+                      <span class="action delete" data-delete>
+                        Delete
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../js/admin.js">
+
+</script>
+  </body>
+</html>

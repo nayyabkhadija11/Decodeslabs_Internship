@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      TechWrite Admin — Media
+    </title>
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-side">
+        <div class="admin-brand">
+          <i class="fa-solid fa-bolt">
+          </i>
+          Tech
+          <span>
+            Write
+          </span>
+        </div>
+        <nav class="admin-nav">
+          <a class="" href="dashboard.html">
+            <i class="fa-solid fa-gauge-high">
+            </i>
+            <span>
+              Dashboard
+            </span>
+          </a>
+          <a class="" href="articles.html">
+            <i class="fa-solid fa-file-lines">
+            </i>
+            <span>
+              Articles
+            </span>
+          </a>
+          <a class="" href="categories.html">
+            <i class="fa-solid fa-folder-tree">
+            </i>
+            <span>
+              Categories
+            </span>
+          </a>
+          <a class="active" href="media.html">
+            <i class="fa-solid fa-images">
+            </i>
+            <span>
+              Media
+            </span>
+          </a>
+          <a class="" href="comments.html">
+            <i class="fa-solid fa-comments">
+            </i>
+            <span>
+              Comments
+            </span>
+          </a>
+          <a class="" href="users.html">
+            <i class="fa-solid fa-users">
+            </i>
+            <span>
+              Users
+            </span>
+          </a>
+          <a class="" href="newsletter.html">
+            <i class="fa-solid fa-newspaper">
+            </i>
+            <span>
+              Newsletter
+            </span>
+          </a>
+          <a class="" href="settings.html">
+            <i class="fa-solid fa-gear">
+            </i>
+            <span>
+              Settings
+            </span>
+          </a>
+          <a href="../index.html">
+            <i class="fa-solid fa-right-from-bracket">
+            </i>
+            <span>
+              Logout
+            </span>
+          </a>
+        </nav>
+      </aside>
+      <main class="admin-main">
+        <header class="admin-top">
+          <div class="admin-user">
+            <i class="fa-regular fa-bell" style="margin-right:18px">
+            </i>
+            <i class="fa-solid fa-circle-user" style="margin-right:7px">
+            </i>
+            Admin
+          </div>
+        </header>
+        <section class="admin-content">
+          <div class="admin-head">
+            <h1>
+              Media Library
+            </h1>
+            <label class="btn">
+              + Upload Media
+              <input id="mediaUpload" type="file" accept="image/*" multiple hidden>
+            </label>
+          </div>
+          <p class="muted" style="margin-top:-10px;margin-bottom:18px">
+            Manage featured images and other media used by your articles.
+          </p>
+          <div id="mediaGrid" class="media-grid">
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-1.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1676299081847-824916de030a?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-2.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1686191128892-3c8a4c2d2d7d?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-3.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-4.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-5.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-6.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85" alt="">
+              <div class="media-name">
+                article-image-7.jpg
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="">
+              <div class="media-name">
+                article-image-8.jpg
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../js/admin.js">
+
+</script>
+  </body>
+</html>

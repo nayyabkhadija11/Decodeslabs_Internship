@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      TechWrite — Sign In
+    </title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container">
+        <a class="logo" href="../index.html">
+          <i class="fa-solid fa-bolt">
+          </i>
+          Tech
+          <span>
+            Write
+          </span>
+        </a>
+        <nav class="navlinks">
+          <a class="" href="../index.html">
+            Home
+          </a>
+          <a class="" href="../pages/categories.html">
+            Categories
+          </a>
+          <a class="" href="../pages/category.html">
+            AI Tools
+          </a>
+          <a class="" href="../pages/category.html">
+            Guides
+          </a>
+          <a class="" href="../pages/about.html">
+            About
+          </a>
+          <a class="" href="../pages/contact.html">
+            Contact
+          </a>
+        </nav>
+        <div class="nav-actions">
+          <button class="search-btn" data-search aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass">
+            </i>
+          </button>
+          <a class="btn" href="../pages/login.html">
+            Sign In
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="container" style="min-height:580px;display:grid;place-items:center">
+      <div class="form-card" style="width:min(420px,100%)">
+        <h1 style="font-size:25px">
+          Sign In
+        </h1>
+        <p class="muted">
+          Admin access to the TechWrite publishing dashboard.
+        </p>
+        <form id="loginForm">
+          <div class="field">
+            <label>
+              Email
+            </label>
+            <input id="email" type="email" placeholder="admin@techwrite.com" required>
+          </div>
+          <div class="field">
+            <label>
+              Password
+            </label>
+            <input id="password" type="password" placeholder="••••••••" required>
+          </div>
+          <button class="btn" style="width:100%">
+            Sign In
+          </button>
+        </form>
+        <p class="muted" style="margin-top:12px">
+          Demo: admin@techwrite.com / admin123
+        </p>
+      </div>
+    </main>
+    <script src="../js/auth.js">
+
+</script>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="../index.html">
+            <i class="fa-solid fa-bolt">
+            </i>
+            Tech
+            <span>
+              Write
+            </span>
+          </a>
+          <p>
+            Your go-to destination for AI tools, technology guides and practical tutorials.
+          </p>
+        </div>
+        <div>
+          <h4>
+            Quick Links
+          </h4>
+          <a href="../index.html">
+            Home
+          </a>
+          <a href="../pages/about.html">
+            About
+          </a>
+          <a href="../pages/contact.html">
+            Contact
+          </a>
+          <a href="#">
+            Privacy Policy
+          </a>
+        </div>
+        <div>
+          <h4>
+            Categories
+          </h4>
+          <a href="../pages/category.html">
+            AI Tools
+          </a>
+          <a href="../pages/category.html">
+            Guides
+          </a>
+          <a href="../pages/category.html">
+            Technology
+          </a>
+          <a href="../pages/category.html">
+            Tutorials
+          </a>
+        </div>
+        <div>
+          <h4>
+            Newsletter
+          </h4>
+          <p>
+            Subscribe to get the latest articles straight to your inbox.
+          </p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();alert('Subscribed in demo mode!')">
+            <input placeholder="Enter your email" style="padding:9px;width:100%;border-radius:5px;border:1px solid #314158">
+            <button class="btn" style="margin-top:8px">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        © 2026 TechWrite. All rights reserved.
+      </div>
+    </footer>
+    <script src="../js/main.js">
+
+</script>
+  </body>
+</html>
